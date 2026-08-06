@@ -193,3 +193,4 @@ npx netlify deploy --prod --dir=dist
   Shopify Restock Notifications.
 - Демо-ссылку StockDivs: текущий адрес на Vercel закрыт защитой деплоя и
   открывает форму входа Vercel, поэтому в карточке её нет.
+# portfolio-dev
