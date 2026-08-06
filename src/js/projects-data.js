@@ -66,37 +66,6 @@ export const projects = [
   },
 
   {
-    id: 'onkron-logistics',
-    title: 'ONKRON Logistics',
-    category: 'web',
-    accent: 'teal',
-    summary:
-      'Производственный сайт фулфилмент-оператора: четыре языка, калькулятор доставки и хранения, отдельные страницы услуг.',
-    problem:
-      'Логистической компании нужен был публичный сайт, который одинаково работает для клиентов из Германии, России, Китая и англоязычных рынков и сразу даёт оценку стоимости услуг, а не только контактную форму.',
-    features: [
-      'Четыре языковые версии (EN / DE / RU / CN) с переключателем и словарями в JSON',
-      'Калькулятор стоимости доставки и хранения с пошаговой формой',
-      'Отдельные разделы: фулфилмент, склад, доставка, маркетплейсы, о компании, контакты, блог, FAQ',
-      'Собственный роутинг на react-router с обработкой несуществующих маршрутов'
-    ],
-    work: [
-      'SPA на Vite с разделением на страницы и переиспользуемые компоненты (Header, Footer, Button, LanguageSwitcher)',
-      'Контекст локализации: словари вынесены в src/locales, тексты не зашиты в разметку',
-      'Стилизация на styled-components с подключением собственных шрифтов',
-      'Логика расчёта в отдельном модуле CalculationForm, отделённая от представления',
-      'Публикация на собственный домен: сборка Vite, CNAME и .htaccess в репозитории'
-    ],
-    stack: ['JavaScript', 'React', 'Vite', 'React Router', 'styled-components', 'i18n (JSON)', 'CSS'],
-    repo: 'https://github.com/webobscure/onkron-logistics',
-    links: [{ label: 'Живой сайт', href: 'https://bmggcorp.com/' }],
-    ghRepo: 'webobscure/onkron-logistics',
-    image: 'images/onkron-logistics.jpg',
-    imageKind: 'screenshot',
-    imageAlt: 'Скриншот сайта фулфилмент-оператора: немецкая версия главной страницы с переключателем языка, меню услуг и блоком калькулятора'
-  },
-
-  {
     id: 'notification-shopify',
     title: 'Shopify Restock Notifications',
     category: 'backend',
