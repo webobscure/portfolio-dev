@@ -1,0 +1,246 @@
+/* ==========================================================================
+   responsive.css — от 320px до широких экранов
+   ========================================================================== */
+
+/* ——— Широкие экраны: показываем боковой индекс и освобождаем под него место ——— */
+@media (min-width: 1400px) {
+  :root {
+    --rail-space: 78px;
+  }
+
+  .rail {
+    display: block;
+  }
+
+  .site-header {
+    padding-left: max(var(--gutter), calc((100vw - 1240px) / 2 + var(--rail-space)));
+  }
+}
+
+/* ——— Планшет ——— */
+@media (max-width: 1080px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__panel {
+    position: static;
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ——— Мобильное меню ——— */
+@media (max-width: 900px) {
+  .nav-toggle {
+    display: grid;
+    z-index: 2;
+  }
+
+  .nav {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    padding: 96px var(--gutter) var(--gutter);
+    background: rgba(5, 6, 13, 0.94);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.34s var(--ease), transform 0.34s var(--ease), visibility 0.34s;
+  }
+
+  .nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    max-width: 380px;
+  }
+
+  .nav__list li {
+    width: 100%;
+  }
+
+  .nav__link {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 1.15rem;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+
+  .nav__link::after {
+    display: none;
+  }
+
+  body.is-nav-open {
+    overflow: hidden;
+  }
+}
+
+/* ——— Планшет / крупный телефон ——— */
+@media (max-width: 860px) {
+  /* на небольших экранах сцена приглушена — текст важнее фона */
+  .scene {
+    opacity: calc(var(--scene-opacity, 1) * 0.6);
+  }
+
+  .project__top,
+  .project:nth-child(even) .project__top {
+    grid-template-columns: 1fr;
+  }
+
+  .project:nth-child(even) .project__media {
+    order: 0;
+  }
+
+  .project__media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .hero {
+    min-height: 92svh;
+    padding: 128px 0 86px;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+}
+
+/* ——— Телефон ——— */
+@media (max-width: 640px) {
+  :root {
+    --gutter: 18px;
+  }
+
+  html {
+    scroll-padding-top: 80px;
+  }
+
+  .section {
+    scroll-margin-top: 80px;
+  }
+
+  .site-header {
+    padding-inline: var(--gutter);
+  }
+
+  .hero__meta {
+    gap: 18px 28px;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .process {
+    grid-template-columns: 1fr;
+  }
+
+  .project__gh {
+    margin-left: 0;
+    width: 100%;
+    order: 3;
+  }
+
+  .contact__item {
+    flex-wrap: wrap;
+    gap: 10px 14px;
+  }
+
+  .contact__item-label {
+    min-width: auto;
+  }
+
+  .contact__item-value {
+    flex: 1 1 100%;
+    order: 3;
+  }
+
+  .to-top {
+    right: 14px;
+    bottom: 14px;
+  }
+}
+
+/* ——— Узкие телефоны (320px) ——— */
+@media (max-width: 380px) {
+  :root {
+    --gutter: 14px;
+  }
+
+  .brand__text {
+    display: none;
+  }
+
+  .project__stack li {
+    font-size: 0.66rem;
+    padding: 4px 9px;
+  }
+
+  .hero__eyebrow {
+    font-size: 0.66rem;
+    padding: 7px 12px;
+    gap: 8px;
+  }
+}
+
+/* ——— Очень широкие экраны ——— */
+@media (min-width: 1800px) {
+  :root {
+    --shell: min(1400px, 100% - 2 * var(--gutter));
+  }
+
+  .site-header {
+    padding-inline: max(var(--gutter), calc((100vw - 1400px) / 2 + var(--rail-space)));
+  }
+}
+
+/* ——— Низкие экраны в альбомной ориентации ——— */
+@media (max-height: 560px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: 116px 0 72px;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+}
+
+/* ——— Печать ——— */
+@media print {
+  .site-header,
+  .rail,
+  .to-top,
+  .cursor,
+  .scroll-progress,
+  .scene,
+  .projects__filters {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .project__details {
+    grid-template-rows: 1fr;
+  }
+}

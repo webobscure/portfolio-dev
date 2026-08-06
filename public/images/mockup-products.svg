@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Абстрактная схема: один шаблон и восемь региональных сборок">
+  <defs>
+    <linearGradient id="prBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111a"/>
+      <stop offset="1" stop-color="#060a11"/>
+    </linearGradient>
+    <linearGradient id="prCore" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3ddad7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4d7dff" stop-opacity="0.3"/>
+    </linearGradient>
+    <radialGradient id="prGlow" cx="0.22" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#3ddad7" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#3ddad7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#prBg)"/>
+  <rect width="1600" height="1000" fill="url(#prGlow)"/>
+
+  <g stroke="#96aaff" stroke-opacity="0.05">
+    <path d="M0 250h1600M0 500h1600M0 750h1600"/>
+    <path d="M400 0v1000M800 0v1000M1200 0v1000"/>
+  </g>
+
+  <!-- связи -->
+  <g fill="none" stroke="#3ddad7" stroke-opacity="0.32" stroke-width="2">
+    <path d="M470 500 C 640 500, 660 160, 900 160"/>
+    <path d="M470 500 C 640 500, 660 258, 900 258"/>
+    <path d="M470 500 C 640 500, 660 356, 900 356"/>
+    <path d="M470 500 C 640 500, 660 454, 900 454"/>
+    <path d="M470 500 C 640 500, 660 552, 900 552"/>
+    <path d="M470 500 C 640 500, 660 650, 900 650"/>
+    <path d="M470 500 C 640 500, 660 748, 900 748"/>
+    <path d="M470 500 C 640 500, 660 846, 900 846"/>
+  </g>
+
+  <!-- конфиг слева -->
+  <g transform="translate(96 330)">
+    <rect width="120" height="340" rx="18" fill="#ffffff" fill-opacity="0.035" stroke="#96aaff" stroke-opacity="0.16"/>
+    <g fill="#ffffff" fill-opacity="0.16">
+      <rect x="24" y="40" width="72" height="10" rx="5"/>
+      <rect x="24" y="76" width="52" height="10" rx="5"/>
+      <rect x="24" y="112" width="66" height="10" rx="5"/>
+      <rect x="24" y="148" width="44" height="10" rx="5"/>
+      <rect x="24" y="184" width="72" height="10" rx="5"/>
+      <rect x="24" y="220" width="58" height="10" rx="5"/>
+      <rect x="24" y="256" width="66" height="10" rx="5"/>
+      <rect x="24" y="292" width="40" height="10" rx="5"/>
+    </g>
+  </g>
+  <path d="M216 500h44" stroke="#3ddad7" stroke-opacity="0.5" stroke-width="2"/>
+
+  <!-- ядро-шаблон -->
+  <g transform="translate(260 380)">
+    <rect width="210" height="240" rx="24" fill="url(#prCore)" stroke="#3ddad7" stroke-opacity="0.5" stroke-width="2"/>
+    <g fill="#04070c" fill-opacity="0.5">
+      <rect x="30" y="38" width="150" height="16" rx="8"/>
+      <rect x="30" y="72" width="112" height="12" rx="6"/>
+    </g>
+    <g stroke="#04070c" stroke-opacity="0.45" stroke-width="2" fill="none">
+      <rect x="30" y="110" width="150" height="46" rx="10"/>
+      <rect x="30" y="170" width="150" height="34" rx="10"/>
+    </g>
+  </g>
+
+  <!-- восемь региональных выходов -->
+  <g>
+    <g transform="translate(900 120)"><rect width="600" height="80" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.18"/><rect x="28" y="26" width="34" height="28" rx="7" fill="#4d7dff" fill-opacity="0.5"/><rect x="82" y="34" width="150" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/><rect x="440" y="34" width="130" height="12" rx="6" fill="#ffffff" fill-opacity="0.1"/></g>
+    <g transform="translate(900 218)"><rect width="600" height="80" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.18"/><rect x="28" y="26" width="34" height="28" rx="7" fill="#8b6cff" fill-opacity="0.5"/><rect x="82" y="34" width="120" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/><rect x="440" y="34" width="130" height="12" rx="6" fill="#ffffff" fill-opacity="0.1"/></g>
+    <g transform="translate(900 316)"><rect width="600" height="80" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.18"/><rect x="28" y="26" width="34" height="28" rx="7" fill="#3ddad7" fill-opacity="0.5"/><rect x="82" y="34" width="168" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/><rect x="440" y="34" width="130" height="12" rx="6" fill="#ffffff" fill-opacity="0.1"/></g>
+    <g transform="translate(900 414)"><rect width="600" height="80" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.18"/><rect x="28" y="26" width="34" height="28" rx="7" fill="#4d7dff" fill-opacity="0.5"/><rect x="82" y="34" width="134" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/><rect x="440" y="34" width="130" height="12" rx="6" fill="#ffffff" fill-opacity="0.1"/></g>
+    <g transform="translate(900 512)"><rect width="600" height="80" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.18"/><rect x="28" y="26" width="34" height="28" rx="7" fill="#8b6cff" fill-opacity="0.5"/><rect x="82" y="34" width="152" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/><rect x="440" y="34" width="130" height="12" rx="6" fill="#ffffff" fill-opacity="0.1"/></g>
+    <g transform="translate(900 610)"><rect width="600" height="80" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.18"/><rect x="28" y="26" width="34" height="28" rx="7" fill="#3ddad7" fill-opacity="0.5"/><rect x="82" y="34" width="110" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/><rect x="440" y="34" width="130" height="12" rx="6" fill="#ffffff" fill-opacity="0.1"/></g>
+    <g transform="translate(900 708)"><rect width="600" height="80" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.18"/><rect x="28" y="26" width="34" height="28" rx="7" fill="#4d7dff" fill-opacity="0.5"/><rect x="82" y="34" width="176" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/><rect x="440" y="34" width="130" height="12" rx="6" fill="#ffffff" fill-opacity="0.1"/></g>
+    <g transform="translate(900 806)"><rect width="600" height="80" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.18"/><rect x="28" y="26" width="34" height="28" rx="7" fill="#8b6cff" fill-opacity="0.5"/><rect x="82" y="34" width="126" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/><rect x="440" y="34" width="130" height="12" rx="6" fill="#ffffff" fill-opacity="0.1"/></g>
+  </g>
+
+  <g fill="#3ddad7">
+    <circle cx="900" cy="160" r="5"/><circle cx="900" cy="258" r="5"/><circle cx="900" cy="356" r="5"/><circle cx="900" cy="454" r="5"/>
+    <circle cx="900" cy="552" r="5"/><circle cx="900" cy="650" r="5"/><circle cx="900" cy="748" r="5"/><circle cx="900" cy="846" r="5"/>
+  </g>
+</svg>

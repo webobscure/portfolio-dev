@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Абстрактная схема сервиса уведомлений: подписка, планировщик, рассылка и панель менеджера">
+  <defs>
+    <linearGradient id="nfBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0d1c"/>
+      <stop offset="1" stop-color="#06070f"/>
+    </linearGradient>
+    <linearGradient id="nfPipe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b6cff" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#8b6cff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#3ddad7" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="nfGlow" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#8b6cff" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#8b6cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#nfBg)"/>
+  <rect width="1600" height="1000" fill="url(#nfGlow)"/>
+
+  <g stroke="#96aaff" stroke-opacity="0.05">
+    <path d="M0 200h1600M0 500h1600M0 800h1600"/>
+    <path d="M400 0v1000M800 0v1000M1200 0v1000"/>
+  </g>
+
+  <!-- Труба конвейера -->
+  <path d="M210 300h1180" stroke="url(#nfPipe)" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#8b6cff">
+    <circle cx="470" cy="300" r="5"/>
+    <circle cx="700" cy="300" r="5" fill-opacity="0.8"/>
+    <circle cx="930" cy="300" r="5" fill="#4d7dff"/>
+    <circle cx="1160" cy="300" r="5" fill="#3ddad7"/>
+  </g>
+
+  <!-- Узел 1: магазины -->
+  <g transform="translate(70 210)">
+    <rect width="280" height="180" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#96aaff" stroke-opacity="0.18"/>
+    <rect x="28" y="30" width="120" height="12" rx="6" fill="#ffffff" fill-opacity="0.24"/>
+    <g transform="translate(28 66)">
+      <rect width="46" height="30" rx="8" fill="#4d7dff" fill-opacity="0.45"/>
+      <rect x="58" width="46" height="30" rx="8" fill="#8b6cff" fill-opacity="0.45"/>
+      <rect x="116" width="46" height="30" rx="8" fill="#3ddad7" fill-opacity="0.45"/>
+      <rect x="174" width="46" height="30" rx="8" fill="#4d7dff" fill-opacity="0.28"/>
+      <rect y="42" width="46" height="30" rx="8" fill="#8b6cff" fill-opacity="0.28"/>
+      <rect x="58" y="42" width="46" height="30" rx="8" fill="#3ddad7" fill-opacity="0.28"/>
+      <rect x="116" y="42" width="46" height="30" rx="8" fill="#4d7dff" fill-opacity="0.45"/>
+      <rect x="174" y="42" width="46" height="30" rx="8" fill="#ffffff" fill-opacity="0.07"/>
+    </g>
+  </g>
+
+  <!-- Узел 2: подписки в базе -->
+  <g transform="translate(400 220)">
+    <rect width="220" height="160" rx="20" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.2"/>
+    <g transform="translate(60 34)" fill="none" stroke="#8b6cff" stroke-opacity="0.7" stroke-width="2.5">
+      <ellipse cx="50" cy="18" rx="50" ry="16"/>
+      <path d="M0 18v56c0 8.8 22.4 16 50 16s50-7.2 50-16V18"/>
+      <path d="M0 46c0 8.8 22.4 16 50 16s50-7.2 50-16"/>
+    </g>
+  </g>
+
+  <!-- Узел 3: планировщик -->
+  <g transform="translate(670 220)">
+    <rect width="220" height="160" rx="20" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.2"/>
+    <g transform="translate(110 80)" fill="none" stroke="#4d7dff" stroke-opacity="0.8" stroke-width="2.5">
+      <circle r="44"/>
+      <path d="M0-44v8M44 0h-8M0 44v-8M-44 0h8"/>
+      <path d="M0 0v-26M0 0l18 12" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Узел 4: доставка -->
+  <g transform="translate(940 220)">
+    <rect width="220" height="160" rx="20" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.2"/>
+    <g transform="translate(58 46)" fill="none" stroke="#3ddad7" stroke-opacity="0.8" stroke-width="2.5" stroke-linejoin="round">
+      <rect width="104" height="68" rx="10"/>
+      <path d="M0 10l52 34 52-34"/>
+    </g>
+  </g>
+
+  <!-- Узел 5: интеграция -->
+  <g transform="translate(1210 220)">
+    <rect width="320" height="160" rx="20" fill="#ffffff" fill-opacity="0.045" stroke="#96aaff" stroke-opacity="0.2"/>
+    <g transform="translate(40 40)">
+      <rect width="240" height="24" rx="12" fill="#3ddad7" fill-opacity="0.3"/>
+      <rect y="40" width="180" height="14" rx="7" fill="#ffffff" fill-opacity="0.16"/>
+      <rect y="66" width="210" height="14" rx="7" fill="#ffffff" fill-opacity="0.1"/>
+    </g>
+  </g>
+
+  <!-- Панель менеджера -->
+  <g transform="translate(70 470)">
+    <rect width="900" height="450" rx="24" fill="#ffffff" fill-opacity="0.03" stroke="#96aaff" stroke-opacity="0.16"/>
+    <rect x="40" y="38" width="180" height="14" rx="7" fill="#ffffff" fill-opacity="0.22"/>
+    <g transform="translate(40 84)">
+      <rect width="120" height="30" rx="15" fill="#8b6cff" fill-opacity="0.35"/>
+      <rect x="134" width="96" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#96aaff" stroke-opacity="0.16"/>
+      <rect x="244" width="110" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#96aaff" stroke-opacity="0.16"/>
+    </g>
+
+    <!-- столбцы аналитики -->
+    <g transform="translate(40 160)">
+      <g fill="#4d7dff" fill-opacity="0.65">
+        <rect x="0" y="120" width="46" height="100" rx="8"/>
+        <rect x="66" y="70" width="46" height="150" rx="8"/>
+        <rect x="132" y="152" width="46" height="68" rx="8"/>
+        <rect x="198" y="40" width="46" height="180" rx="8"/>
+        <rect x="264" y="98" width="46" height="122" rx="8"/>
+      </g>
+      <g fill="#3ddad7" fill-opacity="0.55">
+        <rect x="46" y="168" width="20" height="52" rx="6"/>
+        <rect x="112" y="140" width="20" height="80" rx="6"/>
+        <rect x="178" y="186" width="20" height="34" rx="6"/>
+        <rect x="244" y="120" width="20" height="100" rx="6"/>
+        <rect x="310" y="158" width="20" height="62" rx="6"/>
+      </g>
+      <path d="M0 236h340" stroke="#96aaff" stroke-opacity="0.16"/>
+    </g>
+
+    <!-- таблица подписок -->
+    <g transform="translate(440 160)">
+      <g stroke="#96aaff" stroke-opacity="0.1">
+        <path d="M0 0h420M0 52h420M0 104h420M0 156h420M0 208h420"/>
+      </g>
+      <g fill="#ffffff" fill-opacity="0.2">
+        <rect x="0" y="18" width="150" height="12" rx="6"/>
+        <rect x="0" y="70" width="120" height="12" rx="6"/>
+        <rect x="0" y="122" width="164" height="12" rx="6"/>
+        <rect x="0" y="174" width="134" height="12" rx="6"/>
+      </g>
+      <g fill="#ffffff" fill-opacity="0.1">
+        <rect x="200" y="18" width="90" height="12" rx="6"/>
+        <rect x="200" y="70" width="90" height="12" rx="6"/>
+        <rect x="200" y="122" width="90" height="12" rx="6"/>
+        <rect x="200" y="174" width="90" height="12" rx="6"/>
+      </g>
+      <g>
+        <rect x="330" y="14" width="80" height="20" rx="10" fill="#3ddad7" fill-opacity="0.28"/>
+        <rect x="330" y="66" width="80" height="20" rx="10" fill="#eda100" fill-opacity="0.26"/>
+        <rect x="330" y="118" width="80" height="20" rx="10" fill="#3ddad7" fill-opacity="0.28"/>
+        <rect x="330" y="170" width="80" height="20" rx="10" fill="#3ddad7" fill-opacity="0.28"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Карточка отчёта -->
+  <g transform="translate(1020 470)">
+    <rect width="510" height="450" rx="24" fill="#ffffff" fill-opacity="0.03" stroke="#96aaff" stroke-opacity="0.16"/>
+    <rect x="40" y="38" width="150" height="14" rx="7" fill="#ffffff" fill-opacity="0.22"/>
+    <g transform="translate(40 86)">
+      <rect width="430" height="70" rx="14" fill="#8b6cff" fill-opacity="0.12" stroke="#8b6cff" stroke-opacity="0.28"/>
+      <rect x="24" y="28" width="180" height="14" rx="7" fill="#ffffff" fill-opacity="0.22"/>
+      <rect x="330" y="28" width="76" height="14" rx="7" fill="#3ddad7" fill-opacity="0.5"/>
+    </g>
+    <g transform="translate(40 176)" fill="#ffffff" fill-opacity="0.09">
+      <rect width="430" height="52" rx="12"/>
+      <rect y="66" width="430" height="52" rx="12"/>
+      <rect y="132" width="430" height="52" rx="12"/>
+    </g>
+    <g transform="translate(40 372)">
+      <rect width="200" height="42" rx="21" fill="#3ddad7" fill-opacity="0.28"/>
+      <rect x="216" width="150" height="42" rx="21" fill="#ffffff" fill-opacity="0.06" stroke="#96aaff" stroke-opacity="0.16"/>
+    </g>
+  </g>
+</svg>

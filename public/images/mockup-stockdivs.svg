@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Абстрактный макет панели портфеля">
+  <defs>
+    <linearGradient id="sdBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1f"/>
+      <stop offset="1" stop-color="#070912"/>
+    </linearGradient>
+    <linearGradient id="sdLine" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#4d7dff"/>
+      <stop offset="1" stop-color="#3ddad7"/>
+    </linearGradient>
+    <linearGradient id="sdFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d7dff" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#4d7dff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sdGlow" cx="0.75" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#4d7dff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#4d7dff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sdBg)"/>
+  <rect width="1600" height="1000" fill="url(#sdGlow)"/>
+
+  <g stroke="#96aaff" stroke-opacity="0.05">
+    <path d="M0 200h1600M0 400h1600M0 600h1600M0 800h1600"/>
+    <path d="M200 0v1000M400 0v1000M600 0v1000M800 0v1000M1000 0v1000M1200 0v1000M1400 0v1000"/>
+  </g>
+
+  <!-- боковая колонка -->
+  <rect x="70" y="70" width="230" height="860" rx="22" fill="#ffffff" fill-opacity="0.035" stroke="#96aaff" stroke-opacity="0.14"/>
+  <rect x="104" y="112" width="86" height="14" rx="7" fill="#4d7dff" fill-opacity="0.75"/>
+  <g fill="#ffffff" fill-opacity="0.16">
+    <rect x="104" y="184" width="150" height="12" rx="6"/>
+    <rect x="104" y="228" width="120" height="12" rx="6"/>
+    <rect x="104" y="272" width="162" height="12" rx="6"/>
+    <rect x="104" y="316" width="108" height="12" rx="6"/>
+  </g>
+  <rect x="88" y="172" width="4" height="36" rx="2" fill="#3ddad7"/>
+
+  <!-- график -->
+  <rect x="340" y="70" width="800" height="440" rx="24" fill="#ffffff" fill-opacity="0.03" stroke="#96aaff" stroke-opacity="0.14"/>
+  <rect x="380" y="112" width="180" height="14" rx="7" fill="#ffffff" fill-opacity="0.2"/>
+  <rect x="380" y="146" width="280" height="26" rx="9" fill="#ffffff" fill-opacity="0.1"/>
+
+  <path d="M382 452 L470 400 L556 418 L640 344 L724 372 L810 288 L896 316 L982 236 L1068 268 L1100 214 L1100 470 L382 470 Z" fill="url(#sdFill)"/>
+  <path d="M382 452 L470 400 L556 418 L640 344 L724 372 L810 288 L896 316 L982 236 L1068 268 L1100 214"
+        fill="none" stroke="url(#sdLine)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#3ddad7">
+    <circle cx="810" cy="288" r="7"/>
+    <circle cx="1100" cy="214" r="9"/>
+  </g>
+
+  <!-- кольцо аллокации -->
+  <rect x="1180" y="70" width="350" height="440" rx="24" fill="#ffffff" fill-opacity="0.03" stroke="#96aaff" stroke-opacity="0.14"/>
+  <g transform="translate(1355 300)" fill="none" stroke-width="30" stroke-linecap="round">
+    <circle r="110" stroke="#ffffff" stroke-opacity="0.07"/>
+    <circle r="110" stroke="#4d7dff" stroke-dasharray="290 691" transform="rotate(-90)"/>
+    <circle r="110" stroke="#8b6cff" stroke-dasharray="180 691" stroke-dashoffset="-300" transform="rotate(-90)"/>
+    <circle r="110" stroke="#3ddad7" stroke-dasharray="120 691" stroke-dashoffset="-492" transform="rotate(-90)"/>
+  </g>
+
+  <!-- таблица позиций -->
+  <rect x="340" y="548" width="1190" height="382" rx="24" fill="#ffffff" fill-opacity="0.03" stroke="#96aaff" stroke-opacity="0.14"/>
+  <g stroke="#96aaff" stroke-opacity="0.1">
+    <path d="M370 640h1130M370 712h1130M370 784h1130M370 856h1130"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.14">
+    <rect x="376" y="596" width="120" height="11" rx="5.5"/>
+    <rect x="676" y="596" width="80" height="11" rx="5.5"/>
+    <rect x="916" y="596" width="80" height="11" rx="5.5"/>
+    <rect x="1156" y="596" width="80" height="11" rx="5.5"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.2">
+    <rect x="376" y="668" width="180" height="13" rx="6.5"/>
+    <rect x="376" y="740" width="150" height="13" rx="6.5"/>
+    <rect x="376" y="812" width="196" height="13" rx="6.5"/>
+    <rect x="376" y="884" width="132" height="13" rx="6.5"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.11">
+    <rect x="676" y="668" width="90" height="13" rx="6.5"/>
+    <rect x="676" y="740" width="90" height="13" rx="6.5"/>
+    <rect x="676" y="812" width="90" height="13" rx="6.5"/>
+    <rect x="676" y="884" width="90" height="13" rx="6.5"/>
+    <rect x="916" y="668" width="110" height="13" rx="6.5"/>
+    <rect x="916" y="740" width="110" height="13" rx="6.5"/>
+    <rect x="916" y="812" width="110" height="13" rx="6.5"/>
+    <rect x="916" y="884" width="110" height="13" rx="6.5"/>
+  </g>
+  <g>
+    <rect x="1156" y="666" width="96" height="18" rx="9" fill="#3ddad7" fill-opacity="0.28"/>
+    <rect x="1156" y="738" width="72" height="18" rx="9" fill="#3ddad7" fill-opacity="0.22"/>
+    <rect x="1156" y="810" width="110" height="18" rx="9" fill="#ff6b8a" fill-opacity="0.24"/>
+    <rect x="1156" y="882" width="84" height="18" rx="9" fill="#3ddad7" fill-opacity="0.26"/>
+  </g>
+</svg>
